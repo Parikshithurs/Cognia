@@ -4,7 +4,7 @@ Cognia is an intelligent, real-time focus management and productivity applicatio
 
 ---
 
-## ✨ Feature
+## ✨ Features
 
 - 👁️ **Real-Time Visual Telemetry & Distraction Alerting**
   - Uses **MediaPipe FaceMesh** directly in the browser to track face presence and head posture without sending raw video to any server.
